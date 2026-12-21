@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WokRider: Street Food Dash</title>
+  <style>
+    :root {
+      --navy: #13294B;
+      --blue: #1E50A2;
+      --gold: #FFC42E;
+      --green: #38D34A;
+      --red: #FF4D3D;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--navy) 0%, var(--blue) 55%, var(--navy) 100%);
+      color: #F4F8FF;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 620px;
+      width: 100%;
+      background: rgba(19, 41, 75, 0.92);
+      border: 3px solid var(--gold);
+      border-radius: 24px;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+    h1 {
+      font-size: 2.6rem;
+      letter-spacing: -0.02em;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .sub {
+      display: inline-block;
+      background: var(--navy);
+      border: 2px solid var(--gold);
+      border-radius: 999px;
+      padding: 6px 20px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+    p {
+      line-height: 1.65;
+      color: #DCE8FF;
+      margin-bottom: 24px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #0E2240;
+      background: var(--gold);
+      transition: transform 0.12s ease;
+    }
+    a.btn.secondary {
+      background: var(--green);
+      color: #06260C;
+    }
+    a.btn:hover { transform: translateY(-2px); }
+    footer {
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: #9BB5E0;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>WokRider</h1>
+    <div class="sub">STREET FOOD DASH</div>
+    <p>
+      Weave through bustling Asian street markets, match piping-hot 3-dish orders,
+      dodge trams, tuk-tuks, and parade floats, and deliver for 5-Star streaks on Android.
+    </p>
+    <div class="links">
+      <a class="btn" href="/privacy-policy.html">Privacy Policy</a>
+      <a class="btn secondary" href="mailto:hn6qxbd7w@mozmail.com">Support</a>
+    </div>
+    <footer>
+      &copy; 2026 Ron Olivar &middot; Package ID: <code>com.wokrider.streetdash</code>
+    </footer>
+  </main>
+</body>
+</html>

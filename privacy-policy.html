@@ -91,25 +91,28 @@
     <h2>1. Overview</h2>
     <p>
       This Privacy Policy explains how <strong>WokRider: Street Food Dash</strong> ("the Game", developed by Ron Olivar)
-      handles information when you play on Android. You do not need an account to play, and we never ask for your name,
+      handles information when you play on Android. You do not need to create an account, and we never ask for your name,
       email address, or contacts. The Game shows optional rewarded ads through Google AdMob, sells optional items through
       Google Play, and sends a purchase confirmation to our own server when you buy something, so that purchases cannot be faked.
+      If you are signed in to Google Play Games, the Game also signs you in to its weekly League and sends your Endless
+      run results to our server (see section 5). The rest of the Game works the same whether or not you are signed in.
     </p>
 
     <h2>2. Game Progress Stored on Your Device</h2>
     <p>
       Your gameplay progress (unlocked stages, stars, Tips, Golden Stars, bike upgrades, cosmetics, quest progress, and
-      audio/haptics settings) is saved on your device and is not sent to us. If Android backup is switched on for your
+      audio/haptics settings) is saved on your device and is not sent to us. The only gameplay results that leave your
+      device are the Endless run results used by the weekly League, described in section 5. If Android backup is switched on for your
       device, Android may copy this save file to your own Google account so that it can be restored when you reinstall the
       Game or move to a new phone. That backup is managed by Google under your account; we cannot see or access it. You can
       turn it off in your device's <em>Settings → Google → Backup</em>. Uninstalling the Game or clearing its storage
       deletes the save on your device.
     </p>
 
-    <h2>3. Third-Party Services (Advertising &amp; In-App Purchases)</h2>
+    <h2>3. Third-Party Services (Advertising, In-App Purchases &amp; Sign-In)</h2>
     <p>
-      The Game integrates third-party SDKs provided by Google to support optional rewarded advertisements and optional
-      in-app purchases. These third-party services may collect and
+      The Game integrates third-party SDKs provided by Google to support optional rewarded advertisements, optional
+      in-app purchases, and sign-in for the weekly League. These third-party services may collect and
       process device and usage data in accordance with their own privacy policies:
     </p>
 
@@ -155,6 +158,21 @@
       </li>
     </ul>
 
+    <h3>c. Google Play Games Services (League Sign-In)</h3>
+    <ul>
+      <li>
+        The weekly League identifies you with <strong>Google Play Games</strong>. Google handles the sign-in and tells our
+        server your Play Games player ID and gamer name (see section 5). We never see your Google password, email
+        address, or friends list.
+      </li>
+      <li>
+        You manage your Play Games profile, including your gamer name, in the Google Play Games app or your Google Account.
+      </li>
+      <li>
+        Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+      </li>
+    </ul>
+
     <h2>4. Purchase Verification (Our Server)</h2>
     <p>
       When you complete an in-app purchase, the Game contacts our verification server, which asks Google Play whether the
@@ -162,7 +180,7 @@
     </p>
     <ul>
       <li>the <strong>purchase confirmation token</strong> issued by Google Play and the <strong>product</strong> you bought;</li>
-      <li>a <strong>random install ID</strong> created by the Game on first launch. It is not your Advertising ID and is not
+      <li>a <strong>random install ID</strong> created by the Game on first launch. It is not your Advertising ID and, unless you use the League (section 5), is not
         linked to your name, email address, or Google account.</li>
     </ul>
     <p>
@@ -175,7 +193,46 @@
       All of this data is encrypted in transit.
     </p>
 
-    <h2>5. Children's Privacy</h2>
+    <h2>5. Weekly League (Google Play Games Sign-In)</h2>
+    <p>
+      The League is a weekly leaderboard for points earned in Endless Orders. It is the only part of the Game that uses
+      an account. If you are signed in to Google Play Games on your device, the Game signs you in automatically when it
+      starts and our server creates a League account for you. If you are not signed in to Play Games, no League account
+      is created and nothing in this section applies to you.
+    </p>
+    <p>For the League, our server receives and stores:</p>
+    <ul>
+      <li>your <strong>Google Play Games player ID</strong> and <strong>gamer name</strong>, which we receive from
+        Google when you sign in, not from anything you type;</li>
+      <li>for each Endless run you finish: its <strong>distance, duration, orders delivered, and close calls</strong>,
+        the League Points worked out from them, and the date and time. We use these numbers to calculate your score
+        and to reject scores that could not have been earned in the Game;</li>
+      <li>your <strong>League division, weekly points, bracket, final rank, and weekly rewards</strong>;</li>
+      <li>the Game's <strong>random install ID</strong> (see section 4), which connects your League account to your
+        purchase records on our server;</li>
+      <li>a one-way hash of a temporary sign-in token that keeps you signed in for up to 24 hours.</li>
+    </ul>
+    <p>
+      <strong>What other players can see:</strong> your gamer name, your League Points, and your rank are shown to the
+      other players in your League bracket. Nothing else about you is shown. Riders marked <strong>HOUSE</strong> on the
+      board are generated by our server to fill small brackets and are not real players.
+    </p>
+    <p>
+      Endless runs finished while you are offline are kept on your device and sent the next time the Game is connected
+      and signed in. Your IP address is used briefly to limit abusive traffic and is not stored in readable form.
+      League data is not sold, not used for advertising, and not shared with anyone except our hosting provider,
+      <strong>Cloudflare, Inc.</strong>, which runs the server and database on our behalf. It is encrypted in transit.
+    </p>
+    <p>
+      <strong>Deleting your League account:</strong> open the Game's <strong>Settings</strong> and tap
+      <strong>Delete League account</strong>, or follow the steps on our
+      <a href="/delete-account.html">account deletion page</a>. This removes your player ID, gamer name, runs, scores,
+      and weekly results from our server straight away, and the Game stops signing you in to the League until you choose
+      to sign in again from the League screen. We may also remove scores that break the fair-play rules in our
+      <a href="/terms.html">Terms of Service</a>.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
     <p>
       WokRider: Street Food Dash is intended for players aged <strong>13 and over</strong> and is not directed to children
       under 13 (or the applicable digital consent age in your country). We do not knowingly collect personal information
@@ -183,24 +240,26 @@
       it, please contact us at <a href="mailto:hn6qxbd7w@mozmail.com">hn6qxbd7w@mozmail.com</a> so we can delete it promptly.
     </p>
 
-    <h2>6. Data Retention, Deletion &amp; Your Rights</h2>
+    <h2>7. Data Retention, Deletion &amp; Your Rights</h2>
     <p>
-      Purchase records on our server are kept for as long as needed to prevent fraud, handle refunds, and meet accounting
-      obligations. You can ask us to delete the records connected to your purchases by emailing
+      League data (section 5) is kept for as long as your League account exists and is deleted when you delete the
+      account in the Game or ask us to by email; email requests are completed within 30 days.
+      Purchase records on our server are kept for up to 5 years to prevent fraud, handle refunds, and meet accounting
+      obligations; deleting your League account removes their connection to your Play Games ID and name. You can ask us to delete the records connected to your purchases by emailing
       <a href="mailto:hn6qxbd7w@mozmail.com">hn6qxbd7w@mozmail.com</a> with the Google Play order number from your receipt (it begins with
       "GPA."); we will delete them within 30 days unless the law requires us to keep them. Depending on where you live,
       you may also have the right to access, correct, or object to the processing of your data; contact us at the same
-      address. For data processed by Google AdMob or Google Play, you can use your Google Account privacy controls, your
+      address. For data processed by Google AdMob, Google Play, or Google Play Games, you can use your Google Account privacy controls, your
       Android device settings, or the in-game <strong>Privacy choices</strong> menu (where applicable).
     </p>
 
-    <h2>7. Changes to This Privacy Policy</h2>
+    <h2>8. Changes to This Privacy Policy</h2>
     <p>
       We may update this Privacy Policy from time to time (for example, when adding new features or services). Any updates
       will be posted on this page with a revised Effective Date.
     </p>
 
-    <h2>8. Contact Us</h2>
+    <h2>9. Contact Us</h2>
     <p>
       If you have any questions about this Privacy Policy or WokRider: Street Food Dash, please contact:<br>
       <strong>Ron Olivar</strong><br>

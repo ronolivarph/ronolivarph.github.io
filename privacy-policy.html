@@ -95,14 +95,26 @@
       email address, or contacts. The Game shows optional rewarded ads through Google AdMob, sells optional items through
       Google Play, and sends a purchase confirmation to our own server when you buy something, so that purchases cannot be faked.
       If you are signed in to Google Play Games, the Game also signs you in to its weekly League and sends your Endless
-      run results to our server (see section 5). The rest of the Game works the same whether or not you are signed in.
+      run results to our server, and keeps a copy of your game progress on our server so that it can be restored
+      (see sections 2 and 5). The rest of the Game works the same whether or not you are signed in.
     </p>
 
-    <h2>2. Game Progress Stored on Your Device</h2>
+    <h2>2. Game Progress: On Your Device and in Your Cloud Save</h2>
     <p>
       Your gameplay progress (unlocked stages, stars, Tips, Golden Stars, bike upgrades, cosmetics, quest progress, and
-      audio/haptics settings) is saved on your device and is not sent to us. The only gameplay results that leave your
-      device are the Endless run results used by the weekly League, described in section 5. If Android backup is switched on for your
+      audio/haptics settings) is saved on your device. If you are <strong>not</strong> signed in to Google Play Games, it
+      is not sent to us.
+    </p>
+    <p>
+      <strong>Cloud save.</strong> If you are signed in to Google Play Games, the Game also keeps a copy of your progress
+      on our server, stored under your Play Games player ID, so that your progress and the items you bought come back
+      when you reinstall the Game or move to a new phone. The copy holds the progress listed above (not your audio and
+      haptics settings), and is replaced each time the Game saves a newer one. It is used only to restore your game: it
+      is not sold, not used for advertising, and not shared with anyone except our hosting provider, Cloudflare, Inc.
+      It is deleted when you delete your League account (section 5).
+    </p>
+    <p>
+      The Endless run results used by the weekly League also leave your device, as described in section 5. If Android backup is switched on for your
       device, Android may copy this save file to your own Google account so that it can be restored when you reinstall the
       Game or move to a new phone. That backup is managed by Google under your account; we cannot see or access it. You can
       turn it off in your device's <em>Settings → Google → Backup</em>. Uninstalling the Game or clearing its storage
@@ -210,6 +222,7 @@
       <li>your <strong>League division, weekly points, bracket, final rank, and weekly rewards</strong>;</li>
       <li>the Game's <strong>random install ID</strong> (see section 4), which connects your League account to your
         purchase records on our server;</li>
+      <li>your <strong>cloud save</strong>: a copy of your game progress, described in section 2;</li>
       <li>a one-way hash of a temporary sign-in token that keeps you signed in for up to 24 hours.</li>
     </ul>
     <p>
@@ -227,7 +240,7 @@
       <strong>Deleting your League account:</strong> open the Game's <strong>Settings</strong> and tap
       <strong>Delete League account</strong>, or follow the steps on our
       <a href="/delete-account.html">account deletion page</a>. This removes your player ID, gamer name, runs, scores,
-      and weekly results from our server straight away, and the Game stops signing you in to the League until you choose
+      weekly results, and cloud save from our server straight away (the progress on your device is not touched), and the Game stops signing you in to the League until you choose
       to sign in again from the League screen. We may also remove scores that break the fair-play rules in our
       <a href="/terms.html">Terms of Service</a>.
     </p>

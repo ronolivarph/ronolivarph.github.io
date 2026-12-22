@@ -83,7 +83,7 @@
 
   <main>
     <div class="meta">
-      <strong>Effective Date:</strong> December 21, 2026<br>
+      <strong>Effective Date:</strong> December 22, 2026<br>
       <strong>Developer:</strong> Ron Olivar<br>
       <strong>Contact Email:</strong> <a href="mailto:hn6qxbd7w@mozmail.com">hn6qxbd7w@mozmail.com</a>
     </div>
@@ -91,21 +91,25 @@
     <h2>1. Overview</h2>
     <p>
       This Privacy Policy explains how <strong>WokRider: Street Food Dash</strong> ("the Game", developed by Ron Olivar)
-      handles information when you play on Android. We respect your privacy and do not operate developer-owned backend
-      servers or require you to create an account.
+      handles information when you play on Android. You do not need an account to play, and we never ask for your name,
+      email address, or contacts. The Game shows optional rewarded ads through Google AdMob, sells optional items through
+      Google Play, and sends a purchase confirmation to our own server when you buy something, so that purchases cannot be faked.
     </p>
 
-    <h2>2. Information Stored Locally on Your Device</h2>
+    <h2>2. Game Progress Stored on Your Device</h2>
     <p>
-      All gameplay progress—including unlocked stages, stars, Tips, Golden Stars, bike upgrades, cosmetics, quest progress,
-      and audio/haptics settings—is stored strictly locally on your device. This local save data is not transmitted to us.
-      Uninstalling the Game or clearing the app's storage in Android Settings permanently deletes your local save data.
+      Your gameplay progress (unlocked stages, stars, Tips, Golden Stars, bike upgrades, cosmetics, quest progress, and
+      audio/haptics settings) is saved on your device and is not sent to us. If Android backup is switched on for your
+      device, Android may copy this save file to your own Google account so that it can be restored when you reinstall the
+      Game or move to a new phone. That backup is managed by Google under your account; we cannot see or access it. You can
+      turn it off in your device's <em>Settings → Google → Backup</em>. Uninstalling the Game or clearing its storage
+      deletes the save on your device.
     </p>
 
     <h2>3. Third-Party Services (Advertising &amp; In-App Purchases)</h2>
     <p>
-      While we do not directly collect personal information, the Game integrates trusted third-party SDKs provided by Google
-      to support optional rewarded advertisements and optional in-app purchases. These third-party services may collect and
+      The Game integrates third-party SDKs provided by Google to support optional rewarded advertisements and optional
+      in-app purchases. These third-party services may collect and
       process device and usage data in accordance with their own privacy policies:
     </p>
 
@@ -143,36 +147,60 @@
       </li>
       <li>
         We never receive, process, or store your credit card, bank, or billing credentials. Google Play only provides the
-        Game with purchase confirmation tokens so the Game can grant your items and restore non-consumable purchases.
+        Game with purchase confirmation tokens so the Game can grant your items and restore purchases after a reinstall
+        (see section 4 for how these tokens are verified).
       </li>
       <li>
         Learn more: <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener">Google Payments Privacy Notice</a>.
       </li>
     </ul>
 
-    <h2>4. Children's Privacy</h2>
+    <h2>4. Purchase Verification (Our Server)</h2>
     <p>
-      WokRider: Street Food Dash is designed for a general audience and is not knowingly directed to children under the age
-      of 13 (or the applicable digital consent age in your country). We do not knowingly collect personal information from
-      children. If you believe a child has provided personal data through a third-party service used in the Game, please
-      contact us at <a href="mailto:hn6qxbd7w@mozmail.com">hn6qxbd7w@mozmail.com</a> so we can assist promptly.
+      When you complete an in-app purchase, the Game contacts our verification server, which asks Google Play whether the
+      purchase is genuine. This is done only to prevent fraud. The Game sends:
+    </p>
+    <ul>
+      <li>the <strong>purchase confirmation token</strong> issued by Google Play and the <strong>product</strong> you bought;</li>
+      <li>a <strong>random install ID</strong> created by the Game on first launch. It is not your Advertising ID and is not
+        linked to your name, email address, or Google account.</li>
+    </ul>
+    <p>
+      For each confirmed purchase we keep a record containing the install ID, the product, the Google Play order number,
+      the date, and a one-way hash of the purchase token (not the token itself). Your IP address is used briefly to limit
+      abusive traffic and is not stored in readable form. We never receive your payment card or bank details. This
+      information is not sold, not used for advertising, and not shared with anyone except our hosting provider,
+      <strong>Cloudflare, Inc.</strong>, which runs the server and database on our behalf
+      (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>).
+      All of this data is encrypted in transit.
     </p>
 
-    <h2>5. Data Retention &amp; Your Rights</h2>
+    <h2>5. Children's Privacy</h2>
     <p>
-      Because we do not maintain user accounts or developer servers, we do not store personal data about you. For data
-      processed by Google AdMob or Google Play, you may exercise your rights (access, deletion, consent withdrawal, or
-      objection) through your Google Account privacy controls, your Android device settings, the in-game
-      <strong>Privacy choices</strong> menu (where applicable), or by contacting us directly.
+      WokRider: Street Food Dash is intended for players aged <strong>13 and over</strong> and is not directed to children
+      under 13 (or the applicable digital consent age in your country). We do not knowingly collect personal information
+      from children. If you believe a child has provided personal data through the Game or a third-party service used in
+      it, please contact us at <a href="mailto:hn6qxbd7w@mozmail.com">hn6qxbd7w@mozmail.com</a> so we can delete it promptly.
     </p>
 
-    <h2>6. Changes to This Privacy Policy</h2>
+    <h2>6. Data Retention, Deletion &amp; Your Rights</h2>
+    <p>
+      Purchase records on our server are kept for as long as needed to prevent fraud, handle refunds, and meet accounting
+      obligations. You can ask us to delete the records connected to your purchases by emailing
+      <a href="mailto:hn6qxbd7w@mozmail.com">hn6qxbd7w@mozmail.com</a> with the Google Play order number from your receipt (it begins with
+      "GPA."); we will delete them within 30 days unless the law requires us to keep them. Depending on where you live,
+      you may also have the right to access, correct, or object to the processing of your data; contact us at the same
+      address. For data processed by Google AdMob or Google Play, you can use your Google Account privacy controls, your
+      Android device settings, or the in-game <strong>Privacy choices</strong> menu (where applicable).
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
     <p>
       We may update this Privacy Policy from time to time (for example, when adding new features or services). Any updates
       will be posted on this page with a revised Effective Date.
     </p>
 
-    <h2>7. Contact Us</h2>
+    <h2>8. Contact Us</h2>
     <p>
       If you have any questions about this Privacy Policy or WokRider: Street Food Dash, please contact:<br>
       <strong>Ron Olivar</strong><br>
